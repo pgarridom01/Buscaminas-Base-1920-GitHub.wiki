@@ -9,4 +9,5 @@
 
 
 Contenidos de la Wiki del buscaminas
+[manual de usuario](https://github.com/pgarridom01/Buscaminas-Base-1920-GitHub/wiki/manual-de-usuario)
 [manual de instalacion](https://github.com/pgarridom01/Buscaminas-Base-1920-GitHub/wiki/manual-de-instalacion)
