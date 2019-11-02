@@ -1,6 +1,6 @@
-+# Buscaminas de Pablo Garrido Marin
-+###  Fecha: 31/10/2019
-+###  Curso: 2º DAM
+*# Buscaminas de Pablo Garrido Marin
+*###  Fecha: 31/10/2019
+*###  Curso: 2º DAM
 +![](https://github.com/pgarridom01/material/blob/master/Captura.PNG)
 +Contenidos de la Wiki del buscaminas
 +[Manual de usuario](https://github.com/pgarridom01/Buscaminas-Base-1920-GitHub/wiki/manual-de-usuario)
