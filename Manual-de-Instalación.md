@@ -1,1 +1,3 @@
 Para poder jugar y guardar los resultados, necesitamos descargar el archivo [Buscaminas.rar](https://github.com/pgarridom01/Buscaminas-Base-1920-GitHub/blob/master/Ejecutable/Buscaminas.rar) y descomprimir los archivos en una misma carpeta, en caso de usar solo el .jar sin las demas carpetas, podremos jugar sin problema, pero no se guardaran las puntuaciones.
+
+![](https://github.com/pgarridom01/material/blob/master/carpeta.PNG)
